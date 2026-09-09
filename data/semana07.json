@@ -1,0 +1,183 @@
+{
+  "week": 7,
+  "theme": "Lesson 2 — A Hotel Key Card & In the Snow",
+  "themePt": "Cartão de hotel e na neve (Livro 2)",
+  "themeEmoji": "❄️",
+
+  "vocabulary": [
+    { "en": "key",         "pt": "chave" },
+    { "en": "credit card", "pt": "cartão de crédito" },
+    { "en": "key card",    "pt": "cartão-chave (do hotel)" },
+    { "en": "doorman",     "pt": "porteiro" },
+    { "en": "message",     "pt": "mensagem / recado" },
+    { "en": "package",     "pt": "pacote / encomenda" },
+    { "en": "snow",        "pt": "neve" },
+    { "en": "snowball",    "pt": "bola de neve" },
+    { "en": "snowman",     "pt": "boneco de neve" },
+    { "en": "sled",        "pt": "trenó" },
+    { "en": "snowmobile",  "pt": "moto de neve" },
+    { "en": "snow saucer", "pt": "disco de neve" }
+  ],
+
+  "verbs": [
+    { "en": "to be → am / is / are", "pt": "ser ou estar" },
+    { "en": "Let's + verbo",         "pt": "vamos + verbo (Let's play, Let's give)" }
+  ],
+
+  "dialogue_context_only": [
+    { "name": "John",   "en": "Hey, Bob. What's that?",                  "pt": "Ei, Bob. O que é isso?" },
+    { "name": "Bob",    "en": "Beats me.",                               "pt": "Não faço ideia." },
+    { "name": "John",   "en": "Is it a credit card?",                    "pt": "É um cartão de crédito?" },
+    { "name": "Bob",    "en": "No, it's not. It's a hotel key card.",    "pt": "Não, não é. É um cartão-chave de hotel." },
+    { "name": "Bob",    "en": "Let's give it to the doorman.",           "pt": "Vamos dar para o porteiro." },
+    { "name": "John",   "en": "Yeah.",                                   "pt": "É." },
+    { "name": "Julie",  "en": "Let's play in the snow.",                 "pt": "Vamos brincar na neve." },
+    { "name": "Claire", "en": "OK.",                                     "pt": "Está bem." },
+    { "name": "Julie",  "en": "Watch out! A snowball!",                  "pt": "Cuidado! Uma bola de neve!" },
+    { "name": "Sam",    "en": "I am not an easy target.",                "pt": "Eu não sou um alvo fácil." },
+    { "name": "Julie",  "en": "Hey! Look at that snowman.",              "pt": "Ei! Olha aquele boneco de neve." },
+    { "name": "Claire", "en": "Wow! Neat.",                             "pt": "Uau! Legal." }
+  ],
+
+  "days": [
+    {
+      "day": 1,
+      "weekday": "Segunda-feira",
+      "generated": true,
+      "copyWords": ["key", "credit card", "doorman", "snow", "snowball"],
+      "complete": [
+        { "before": "What's that? It's a", "after": ".", "hint": "chave",         "answer": "key" },
+        { "before": "Is it a",             "after": "?", "hint": "cartão de crédito","answer": "credit card" },
+        { "before": "Let's give it to the","after": ".", "hint": "porteiro",      "answer": "doorman" },
+        { "before": "Let's play in the",   "after": ".", "hint": "neve",          "answer": "snow" },
+        { "before": "Watch out! A",        "after": "!", "hint": "bola de neve",  "answer": "snowball" },
+        { "before": "Look at that",        "after": ".", "hint": "boneco de neve","answer": "snowman" }
+      ],
+      "writing": {
+        "model": "It's a + [objeto].",
+        "example": { "en": "It's a key card.", "pt": "É um cartão-chave." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "chave",       "options": ["key", "credit card", "doorman", "message"],  "answer": "key" },
+          { "prompt": "porteiro",    "options": ["doorman", "key", "package", "snowman"],       "answer": "doorman" },
+          { "prompt": "neve",        "options": ["snow", "snowball", "snowman", "sled"],        "answer": "snow" },
+          { "prompt": "bola de neve","options": ["snowball", "snowman", "snow", "key"],         "answer": "snowball" }
+        ]
+      }
+    },
+
+    {
+      "day": 2,
+      "weekday": "Terça-feira",
+      "generated": true,
+      "copyWords": ["key card", "message", "package", "snowman", "sled"],
+      "complete": [
+        { "before": "Give this",           "after": "to your mom, please.", "hint": "mensagem",           "answer": "message" },
+        { "before": "Give this",           "after": "to your mom, please.", "hint": "pacote",             "answer": "package" },
+        { "before": "Is it a",             "after": "?",                    "hint": "cartão-chave",       "answer": "key card" },
+        { "before": "Look at that",        "after": ".",                    "hint": "trenó",              "answer": "sled" },
+        { "before": "What's that? It's a", "after": ".",                    "hint": "boneco de neve",     "answer": "snowman" },
+        { "before": "Are you a",           "after": "?",                    "hint": "porteiro",           "answer": "doorman" }
+      ],
+      "writing": {
+        "model": "Give this + [objeto] + to your mom, please.",
+        "example": { "en": "Give this message to your mom, please.", "pt": "Dê este recado para a sua mãe, por favor." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "cartão-chave (do hotel)", "options": ["key card", "credit card", "key", "message"],   "answer": "key card" },
+          { "prompt": "mensagem / recado",       "options": ["message", "package", "key", "doorman"],         "answer": "message" },
+          { "prompt": "pacote / encomenda",      "options": ["package", "message", "key card", "sled"],       "answer": "package" },
+          { "prompt": "trenó",                   "options": ["sled", "snowmobile", "snowball", "snow saucer"],"answer": "sled" }
+        ]
+      }
+    },
+
+    {
+      "day": 3,
+      "weekday": "Quarta-feira",
+      "generated": true,
+      "copyWords": ["key", "doorman", "snow", "snowball", "snowmobile"],
+      "complete": [
+        { "before": "Look at that",        "after": ".", "hint": "moto de neve",     "answer": "snowmobile" },
+        { "before": "Is it a",             "after": "?", "hint": "chave",            "answer": "key" },
+        { "before": "What's that? It's a", "after": ".", "hint": "bola de neve",     "answer": "snowball" },
+        { "before": "Give this key to the","after": ".", "hint": "porteiro",         "answer": "doorman" },
+        { "before": "No, it's not. It's a","after": ".", "hint": "cartão-chave",     "answer": "key card" },
+        { "before": "Look at that",        "after": ".", "hint": "disco de neve",    "answer": "snow saucer" }
+      ],
+      "writing": {
+        "model": "Look at that + [objeto].",
+        "example": { "en": "Look at that snowman.", "pt": "Olha aquele boneco de neve." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "chave",       "options": ["key", "doorman", "credit card", "snowball"],       "answer": "key" },
+          { "prompt": "moto de neve","options": ["snowmobile", "sled", "snow saucer", "snowman"],    "answer": "snowmobile" },
+          { "prompt": "porteiro",    "options": ["doorman", "key", "message", "package"],            "answer": "doorman" },
+          { "prompt": "neve",        "options": ["snow", "snowball", "snowman", "snowmobile"],       "answer": "snow" }
+        ]
+      }
+    },
+
+    {
+      "day": 4,
+      "weekday": "Quinta-feira",
+      "generated": true,
+      "copyWords": ["credit card", "message", "package", "snowman", "snow saucer"],
+      "complete": [
+        { "before": "What's that? It's a",   "after": ".",           "hint": "cartão de crédito", "answer": "credit card" },
+        { "before": "Give this",             "after": "to the doorman.","hint": "pacote",          "answer": "package" },
+        { "before": "Is it a",               "after": "?",           "hint": "disco de neve",     "answer": "snow saucer" },
+        { "before": "Is it a",               "after": "to your mom?", "hint": "mensagem",          "answer": "message" },
+        { "before": "Is that a",             "after": "?",           "hint": "boneco de neve",    "answer": "snowman" },
+        { "before": "It's not a",            "after": ".",           "hint": "cartão de crédito", "answer": "credit card" }
+      ],
+      "writing": {
+        "model": "Is it a + [objeto]?",
+        "example": { "en": "Is it a credit card?", "pt": "É um cartão de crédito?" }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "cartão de crédito",  "options": ["credit card", "key card", "key", "message"],        "answer": "credit card" },
+          { "prompt": "mensagem / recado",  "options": ["message", "package", "doorman", "snowman"],          "answer": "message" },
+          { "prompt": "pacote / encomenda", "options": ["package", "message", "key", "sled"],                 "answer": "package" },
+          { "prompt": "disco de neve",      "options": ["snow saucer", "sled", "snowmobile", "snowball"],     "answer": "snow saucer" }
+        ]
+      }
+    },
+
+    {
+      "day": 5,
+      "weekday": "Sexta-feira",
+      "generated": true,
+      "copyWords": ["key card", "doorman", "sled", "snowmobile", "snow saucer"],
+      "complete": [
+        { "before": "Is this your",           "after": "?", "hint": "chave",         "answer": "key" },
+        { "before": "Give this message to the","after": ".", "hint": "porteiro",     "answer": "doorman" },
+        { "before": "Is it a",                "after": "?", "hint": "trenó",         "answer": "sled" },
+        { "before": "Is it a",                "after": "?", "hint": "moto de neve",  "answer": "snowmobile" },
+        { "before": "What's that? It's a",    "after": ".", "hint": "disco de neve", "answer": "snow saucer" },
+        { "before": "It's a",                 "after": ".", "hint": "boneco de neve","answer": "snowman" }
+      ],
+      "writing": {
+        "model": "Is this your + [objeto]?",
+        "example": { "en": "Is this your key?", "pt": "Esta é a sua chave?" }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "cartão-chave (do hotel)", "options": ["key card", "credit card", "key", "package"],     "answer": "key card" },
+          { "prompt": "trenó",                   "options": ["sled", "snowmobile", "snow saucer", "snowman"],  "answer": "sled" },
+          { "prompt": "moto de neve",            "options": ["snowmobile", "sled", "snow saucer", "snowball"], "answer": "snowmobile" },
+          { "prompt": "disco de neve",           "options": ["snow saucer", "snowmobile", "sled", "snowman"],  "answer": "snow saucer" }
+        ]
+      }
+    }
+  ]
+}
