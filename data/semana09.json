@@ -1,0 +1,178 @@
+{
+  "week": 9,
+  "theme": "Lesson 6 — At a Baseball Game",
+  "themePt": "Num jogo de beisebol (Livro 2)",
+  "themeEmoji": "⚾",
+
+  "vocabulary": [
+    { "en": "baseball", "pt": "beisebol" },
+    { "en": "football", "pt": "futebol americano" },
+    { "en": "player",   "pt": "jogador(a)" },
+    { "en": "stadium",  "pt": "estádio" },
+    { "en": "guy",      "pt": "cara / rapaz" },
+    { "en": "name",     "pt": "nome" },
+    { "en": "new",      "pt": "novo(a)" },
+    { "en": "good",     "pt": "bom / boa" }
+  ],
+
+  "verbs": [
+    { "en": "to be → he is / he's", "pt": "ser ou estar (ele é)" },
+    { "en": "he / his",             "pt": "ele / dele" },
+    { "en": "Let's go / Let's play","pt": "vamos (ir / jogar)" }
+  ],
+
+  "dialogue_context_only": [
+    { "name": "Sean",      "en": "Hi, Victor! How are you?",                       "pt": "Oi, Victor! Como você está?" },
+    { "name": "Victor",    "en": "I'm fine, thanks.",                              "pt": "Estou bem, obrigado." },
+    { "name": "Mr. Allen", "en": "Come on, boys. Let's go to the stadium.",        "pt": "Vamos, meninos. Vamos para o estádio." },
+    { "name": "Victor",    "en": "OK.",                                            "pt": "Está bem." },
+    { "name": "Sean",      "en": "Look at that blond guy. Is he a new player?",    "pt": "Olha aquele cara loiro. Ele é um jogador novo?" },
+    { "name": "Mr. Allen", "en": "Yes, he is.",                                    "pt": "Sim, ele é." },
+    { "name": "Sean",      "en": "What's his name?",                               "pt": "Qual é o nome dele?" },
+    { "name": "Victor",    "en": "It's Jonathan Hood.",                            "pt": "É Jonathan Hood." },
+    { "name": "Sean",      "en": "Is he a good player?",                           "pt": "Ele é um bom jogador?" },
+    { "name": "Victor",    "en": "Yeah, he's really good.",                        "pt": "É, ele é muito bom." }
+  ],
+
+  "days": [
+    {
+      "day": 1,
+      "weekday": "Segunda-feira",
+      "generated": true,
+      "copyWords": ["baseball", "football", "player", "stadium", "name"],
+      "complete": [
+        { "before": "Let's go to the",       "after": ".",          "hint": "estádio",            "answer": "stadium" },
+        { "before": "Let's play",            "after": ", Ted.",     "hint": "beisebol",           "answer": "baseball" },
+        { "before": "Is he a new",           "after": "?",          "hint": "jogador",            "answer": "player" },
+        { "before": "What's his",            "after": "?",          "hint": "nome",               "answer": "name" },
+        { "before": "Look at that blond",    "after": ".",          "hint": "cara / rapaz",       "answer": "guy" },
+        { "before": "How are you? I'm",      "after": ", thanks.",  "hint": "bem",                "answer": "fine" }
+      ],
+      "writing": {
+        "model": "Let's go to the + [lugar].",
+        "example": { "en": "Let's go to the stadium.", "pt": "Vamos para o estádio." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "estádio",           "options": ["stadium", "player", "baseball", "name"],    "answer": "stadium" },
+          { "prompt": "beisebol",          "options": ["baseball", "football", "stadium", "guy"],   "answer": "baseball" },
+          { "prompt": "jogador(a)",        "options": ["player", "guy", "name", "stadium"],         "answer": "player" },
+          { "prompt": "futebol americano", "options": ["football", "baseball", "player", "good"],   "answer": "football" }
+        ]
+      }
+    },
+
+    {
+      "day": 2,
+      "weekday": "Terça-feira",
+      "generated": true,
+      "copyWords": ["guy", "new", "good", "player", "baseball"],
+      "complete": [
+        { "before": "Is he a",               "after": "player?",       "hint": "bom",               "answer": "good" },
+        { "before": "Yes, he",               "after": ".",             "hint": "é",                 "answer": "is" },
+        { "before": "That guy is a good",    "after": "player.",       "hint": "futebol americano", "answer": "football" },
+        { "before": "This",                  "after": "is neat.",      "hint": "estádio",           "answer": "stadium" },
+        { "before": "Is he a",               "after": "player?",       "hint": "novo",              "answer": "new" },
+        { "before": "How are you? Pretty",   "after": ".",             "hint": "bem (bom)",         "answer": "good" }
+      ],
+      "writing": {
+        "model": "Is he a + [novo / bom] + player?",
+        "example": { "en": "Is he a new player?", "pt": "Ele é um jogador novo?" }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "cara / rapaz", "options": ["guy", "name", "player", "new"],      "answer": "guy" },
+          { "prompt": "novo(a)",      "options": ["new", "good", "fine", "guy"],         "answer": "new" },
+          { "prompt": "bom / boa",    "options": ["good", "new", "fine", "name"],        "answer": "good" },
+          { "prompt": "(ele) é",      "options": ["is", "his", "he", "fine"],            "answer": "is" }
+        ]
+      }
+    },
+
+    {
+      "day": 3,
+      "weekday": "Quarta-feira",
+      "generated": true,
+      "copyWords": ["stadium", "name", "guy", "football", "new"],
+      "complete": [
+        { "before": "What's",              "after": "name?",                 "hint": "dele",              "answer": "his" },
+        { "before": "My new neighbor is a","after": "player.",               "hint": "beisebol",          "answer": "baseball" },
+        { "before": "Come on, boys. Let's go to the", "after": ".",          "hint": "estádio",           "answer": "stadium" },
+        { "before": "That",                "after": "is a new player.",      "hint": "cara / rapaz",      "answer": "guy" },
+        { "before": "He's a",              "after": "player.",               "hint": "novo",              "answer": "new" },
+        { "before": "His",                 "after": "is Jonathan.",          "hint": "nome",              "answer": "name" }
+      ],
+      "writing": {
+        "model": "His name is + [nome].",
+        "example": { "en": "His name is Jonathan.", "pt": "O nome dele é Jonathan." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "nome",      "options": ["name", "new", "guy", "good"],                "answer": "name" },
+          { "prompt": "dele",      "options": ["his", "he", "is", "guy"],                    "answer": "his" },
+          { "prompt": "estádio",   "options": ["stadium", "football", "player", "baseball"], "answer": "stadium" },
+          { "prompt": "novo(a)",   "options": ["new", "name", "good", "fine"],               "answer": "new" }
+        ]
+      }
+    },
+
+    {
+      "day": 4,
+      "weekday": "Quinta-feira",
+      "generated": true,
+      "copyWords": ["football", "player", "good", "baseball", "stadium"],
+      "complete": [
+        { "before": "Let's play",          "after": ".",                     "hint": "futebol americano", "answer": "football" },
+        { "before": "He's a really good",  "after": ".",                     "hint": "jogador",           "answer": "player" },
+        { "before": "How are you? I'm all","after": ".",                     "hint": "bem (tudo certo)",  "answer": "right" },
+        { "before": "Is he a baseball",    "after": "?",                     "hint": "jogador",           "answer": "player" },
+        { "before": "Yeah, he's really",   "after": ".",                     "hint": "bom",               "answer": "good" },
+        { "before": "Look at that",        "after": ". It's neat.",          "hint": "estádio",           "answer": "stadium" }
+      ],
+      "writing": {
+        "model": "He's a good + [esporte] + player.",
+        "example": { "en": "He's a good baseball player.", "pt": "Ele é um bom jogador de beisebol." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "futebol americano",  "options": ["football", "baseball", "stadium", "guy"],  "answer": "football" },
+          { "prompt": "jogador(a)",         "options": ["player", "stadium", "name", "new"],        "answer": "player" },
+          { "prompt": "bom / boa",          "options": ["good", "new", "right", "fine"],            "answer": "good" },
+          { "prompt": "beisebol",           "options": ["baseball", "football", "player", "name"],  "answer": "baseball" }
+        ]
+      }
+    },
+
+    {
+      "day": 5,
+      "weekday": "Sexta-feira",
+      "generated": true,
+      "copyWords": ["guy", "name", "new", "good", "football"],
+      "complete": [
+        { "before": "Is that",             "after": "a new player?",         "hint": "ele",               "answer": "he" },
+        { "before": "Look at that",        "after": ". What's his name?",    "hint": "cara / rapaz",      "answer": "guy" },
+        { "before": "My new neighbor is a football", "after": ".",           "hint": "jogador",           "answer": "player" },
+        { "before": "Is he a",             "after": "football player?",      "hint": "bom",               "answer": "good" },
+        { "before": "What's your",         "after": "?",                     "hint": "nome",              "answer": "name" },
+        { "before": "Look! A",             "after": "player.",               "hint": "novo",              "answer": "new" }
+      ],
+      "writing": {
+        "model": "Look at that + [cabelo] + guy.",
+        "example": { "en": "Look at that blond guy.", "pt": "Olha aquele cara loiro." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "cara / rapaz", "options": ["guy", "player", "name", "he"],        "answer": "guy" },
+          { "prompt": "ele",          "options": ["he", "his", "is", "guy"],             "answer": "he" },
+          { "prompt": "nome",         "options": ["name", "new", "guy", "player"],       "answer": "name" },
+          { "prompt": "bem",          "options": ["fine", "good", "new", "right"],       "answer": "fine" }
+        ]
+      }
+    }
+  ]
+}

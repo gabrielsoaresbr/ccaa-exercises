@@ -1,0 +1,185 @@
+{
+  "week": 10,
+  "theme": "Lesson 7 — In the Front Yard & In New York",
+  "themePt": "No jardim da frente e em Nova York (Livro 2)",
+  "themeEmoji": "🗽",
+
+  "vocabulary": [
+    { "en": "front yard",     "pt": "jardim da frente" },
+    { "en": "backyard",       "pt": "quintal (dos fundos)" },
+    { "en": "park",           "pt": "parque" },
+    { "en": "brother",        "pt": "irmão" },
+    { "en": "sister",         "pt": "irmã" },
+    { "en": "cousins",        "pt": "primos" },
+    { "en": "parents",        "pt": "pais" },
+    { "en": "grandparents",   "pt": "avós" },
+    { "en": "aunt",           "pt": "tia" },
+    { "en": "uncle",          "pt": "tio" },
+    { "en": "building",       "pt": "prédio" },
+    { "en": "map",            "pt": "mapa" },
+    { "en": "subway station", "pt": "estação de metrô" },
+    { "en": "tickets",        "pt": "bilhetes / passagens" }
+  ],
+
+  "verbs": [
+    { "en": "to be → they are / they aren't", "pt": "ser ou estar (eles são / não são)" },
+    { "en": "my / your / his / her / their",  "pt": "meu / seu / dele / dela / deles" },
+    { "en": "Let's get",                      "pt": "vamos pegar / comprar" }
+  ],
+
+  "dialogue_context_only": [
+    { "name": "Charles",     "en": "Are Kelly and Jeff at home, Mrs. Cooper?",                        "pt": "A Kelly e o Jeff estão em casa, Sra. Cooper?" },
+    { "name": "Mrs. Cooper", "en": "No, they aren't.",                                                "pt": "Não, não estão." },
+    { "name": "Mrs. Cooper", "en": "They are at the park with their cousins from Canada.",            "pt": "Eles estão no parque com os primos do Canadá." },
+    { "name": "Charles",     "en": "Oh, OK. Bye, Mrs. Cooper.",                                       "pt": "Ah, está bem. Tchau, Sra. Cooper." },
+    { "name": "Mrs. Cooper", "en": "Bye, Charles.",                                                   "pt": "Tchau, Charles." },
+    { "name": "Kevin",       "en": "Is the entrance to the subway station far from here, Dad?",       "pt": "A entrada da estação de metrô fica longe daqui, pai?" },
+    { "name": "Mr. Davis",   "en": "No, it's not. Look, there it is, in front of those brick buildings.", "pt": "Não. Olha, ali está, na frente daqueles prédios de tijolo." },
+    { "name": "Kevin",       "en": "Oh, yes!",                                                        "pt": "Ah, é!" },
+    { "name": "Mr. Davis",   "en": "Come on, Kevin. Let's get the tickets.",                          "pt": "Vamos, Kevin. Vamos comprar os bilhetes." },
+    { "name": "Kevin",       "en": "Hey, Dad. These maps are cool.",                                  "pt": "Ei, pai. Esses mapas são legais." },
+    { "name": "Mr. Davis",   "en": "Yeah. Let's get one.",                                            "pt": "É. Vamos pegar um." }
+  ],
+
+  "days": [
+    {
+      "day": 1,
+      "weekday": "Segunda-feira",
+      "generated": true,
+      "copyWords": ["front yard", "park", "cousins", "parents", "tickets"],
+      "complete": [
+        { "before": "They are at the",           "after": ".",                   "hint": "parque",               "answer": "park" },
+        { "before": "They are at the park with their", "after": ".",            "hint": "primos",               "answer": "cousins" },
+        { "before": "Are they your",             "after": "?",                   "hint": "pais",                 "answer": "parents" },
+        { "before": "Let's play in the",         "after": ", Paul.",             "hint": "jardim da frente",     "answer": "front yard" },
+        { "before": "Let's get the",             "after": ".",                   "hint": "bilhetes",             "answer": "tickets" },
+        { "before": "No, they",                  "after": ".",                   "hint": "não estão",            "answer": "aren't" }
+      ],
+      "writing": {
+        "model": "They are at the + [lugar].",
+        "example": { "en": "They are at the park.", "pt": "Eles estão no parque." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "parque",           "options": ["park", "front yard", "backyard", "building"],   "answer": "park" },
+          { "prompt": "primos",           "options": ["cousins", "parents", "uncle", "sister"],        "answer": "cousins" },
+          { "prompt": "pais",             "options": ["parents", "grandparents", "cousins", "aunt"],   "answer": "parents" },
+          { "prompt": "jardim da frente", "options": ["front yard", "backyard", "park", "map"],        "answer": "front yard" }
+        ]
+      }
+    },
+
+    {
+      "day": 2,
+      "weekday": "Terça-feira",
+      "generated": true,
+      "copyWords": ["backyard", "brother", "sister", "grandparents", "map"],
+      "complete": [
+        { "before": "She's in the",       "after": "with Bob.",     "hint": "quintal",       "answer": "backyard" },
+        { "before": "Is Laura your",      "after": "?",             "hint": "irmã",          "answer": "sister" },
+        { "before": "Are they your",      "after": "?",             "hint": "avós",          "answer": "grandparents" },
+        { "before": "That's my",          "after": ".",             "hint": "irmão",         "answer": "brother" },
+        { "before": "Is this a",          "after": "of New York?",  "hint": "mapa",          "answer": "map" },
+        { "before": "Yes, they",          "after": ".",             "hint": "são",           "answer": "are" }
+      ],
+      "writing": {
+        "model": "Are they your + [família]?",
+        "example": { "en": "Are they your grandparents?", "pt": "Eles são seus avós?" }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "quintal (dos fundos)", "options": ["backyard", "front yard", "park", "subway station"], "answer": "backyard" },
+          { "prompt": "irmão",                "options": ["brother", "sister", "uncle", "cousins"],              "answer": "brother" },
+          { "prompt": "avós",                 "options": ["grandparents", "parents", "cousins", "aunt"],         "answer": "grandparents" },
+          { "prompt": "mapa",                 "options": ["map", "tickets", "building", "park"],                 "answer": "map" }
+        ]
+      }
+    },
+
+    {
+      "day": 3,
+      "weekday": "Quarta-feira",
+      "generated": true,
+      "copyWords": ["aunt", "uncle", "building", "subway station", "cousins"],
+      "complete": [
+        { "before": "Are they your aunt and",        "after": "?",                     "hint": "tio",              "answer": "uncle" },
+        { "before": "Is the",                        "after": "far from here?",        "hint": "estação de metrô", "answer": "subway station" },
+        { "before": "Look! That brick",              "after": "is cool.",              "hint": "prédio",           "answer": "building" },
+        { "before": "Is your",                       "after": "from Canada?",          "hint": "tia",              "answer": "aunt" },
+        { "before": "They are my",                   "after": "from Canada.",          "hint": "primos",           "answer": "cousins" },
+        { "before": "Their",                         "after": "are cool.",             "hint": "bilhetes",         "answer": "tickets" }
+      ],
+      "writing": {
+        "model": "Is the + [lugar] + far from here?",
+        "example": { "en": "Is the subway station far from here?", "pt": "A estação de metrô fica longe daqui?" }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "tia",              "options": ["aunt", "uncle", "sister", "parents"],               "answer": "aunt" },
+          { "prompt": "tio",              "options": ["uncle", "aunt", "brother", "grandparents"],         "answer": "uncle" },
+          { "prompt": "estação de metrô", "options": ["subway station", "building", "park", "backyard"],   "answer": "subway station" },
+          { "prompt": "prédio",           "options": ["building", "map", "front yard", "tickets"],         "answer": "building" }
+        ]
+      }
+    },
+
+    {
+      "day": 4,
+      "weekday": "Quinta-feira",
+      "generated": true,
+      "copyWords": ["parents", "sister", "park", "map", "tickets"],
+      "complete": [
+        { "before": "Are your",                "after": "at home, Liz?",        "hint": "pais",             "answer": "parents" },
+        { "before": "Hey, Dad. Let's get a",   "after": ".",                    "hint": "mapa",             "answer": "map" },
+        { "before": "Let's get the tickets for the", "after": ".",              "hint": "estação de metrô", "answer": "subway station" },
+        { "before": "No, she's my",            "after": ".",                    "hint": "irmã",             "answer": "sister" },
+        { "before": "Is the",                  "after": "far from here?",       "hint": "parque",           "answer": "park" },
+        { "before": "What's",                  "after": "name?",                "hint": "dela",             "answer": "her" }
+      ],
+      "writing": {
+        "model": "Let's get the + [objeto].",
+        "example": { "en": "Let's get the tickets.", "pt": "Vamos comprar os bilhetes." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "irmã",                 "options": ["sister", "brother", "aunt", "cousins"],           "answer": "sister" },
+          { "prompt": "bilhetes / passagens", "options": ["tickets", "map", "building", "park"],             "answer": "tickets" },
+          { "prompt": "dela",                 "options": ["her", "his", "their", "your"],                    "answer": "her" },
+          { "prompt": "deles",                "options": ["their", "her", "his", "my"],                      "answer": "their" }
+        ]
+      }
+    },
+
+    {
+      "day": 5,
+      "weekday": "Sexta-feira",
+      "generated": true,
+      "copyWords": ["front yard", "backyard", "brother", "grandparents", "building"],
+      "complete": [
+        { "before": "Are Kelly and Jeff in the", "after": "?",                  "hint": "quintal",          "answer": "backyard" },
+        { "before": "My",                        "after": "is in the front yard.", "hint": "irmão",          "answer": "brother" },
+        { "before": "They are at the park with their", "after": ".",            "hint": "avós",             "answer": "grandparents" },
+        { "before": "Is that",                   "after": "apartment?",         "hint": "dele",             "answer": "his" },
+        { "before": "Let's play in the",         "after": ".",                  "hint": "jardim da frente", "answer": "front yard" },
+        { "before": "Is your",                   "after": "from New York?",     "hint": "tio",              "answer": "uncle" }
+      ],
+      "writing": {
+        "model": "My + [família] + is in the + [lugar].",
+        "example": { "en": "My sister is in the backyard.", "pt": "Minha irmã está no quintal." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "jardim da frente", "options": ["front yard", "backyard", "park", "building"],      "answer": "front yard" },
+          { "prompt": "quintal (dos fundos)", "options": ["backyard", "front yard", "subway station", "park"], "answer": "backyard" },
+          { "prompt": "dele",             "options": ["his", "her", "their", "my"],                       "answer": "his" },
+          { "prompt": "avós",             "options": ["grandparents", "parents", "uncle", "cousins"],     "answer": "grandparents" }
+        ]
+      }
+    }
+  ]
+}

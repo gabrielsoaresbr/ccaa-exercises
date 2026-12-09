@@ -1,0 +1,183 @@
+{
+  "week": 11,
+  "theme": "Lesson 8 — At the Mall",
+  "themePt": "No shopping (Livro 2)",
+  "themeEmoji": "🛍️",
+
+  "vocabulary": [
+    { "en": "mall",           "pt": "shopping" },
+    { "en": "candy",          "pt": "doces / balas" },
+    { "en": "candy kiosk",    "pt": "quiosque de doces" },
+    { "en": "parking lot",    "pt": "estacionamento" },
+    { "en": "security guard", "pt": "segurança" },
+    { "en": "exit",           "pt": "saída" },
+    { "en": "late",           "pt": "atrasado(a)" },
+    { "en": "sleepy",         "pt": "com sono" },
+    { "en": "busy",           "pt": "ocupado(a)" },
+    { "en": "sad",            "pt": "triste" },
+    { "en": "fifteen",        "pt": "quinze (15)" },
+    { "en": "twenty",         "pt": "vinte (20)" }
+  ],
+
+  "verbs": [
+    { "en": "to be → we are / we aren't", "pt": "ser ou estar (nós somos/estamos / não estamos)" },
+    { "en": "our",                        "pt": "nosso(a)" },
+    { "en": "Turn right / Turn left",     "pt": "vire à direita / vire à esquerda" }
+  ],
+
+  "dialogue_context_only": [
+    { "name": "Philip",         "en": "Magic Ring is on at seven-fifteen.",                         "pt": "Magic Ring passa às sete e quinze." },
+    { "name": "Marilyn",        "en": "Oh, it's seven-twenty.",                                     "pt": "Ah, são sete e vinte." },
+    { "name": "Philip",         "en": "Let's go home now, Dad.",                                    "pt": "Vamos para casa agora, pai." },
+    { "name": "Marilyn",        "en": "Yeah, please, Dad.",                                         "pt": "É, por favor, pai." },
+    { "name": "Mr. Fox",        "en": "Why are you in such a hurry?",                               "pt": "Por que vocês estão com tanta pressa?" },
+    { "name": "Philip",         "en": "Because we are late for the Magic Ring show.",               "pt": "Porque estamos atrasados para o show do Magic Ring." },
+    { "name": "Philip",         "en": "Where's the exit to the parking lot, please?",               "pt": "Onde fica a saída para o estacionamento, por favor?" },
+    { "name": "Security Guard", "en": "Go straight ahead. Turn right at the candy kiosk.",          "pt": "Siga em frente. Vire à direita no quiosque de doces." },
+    { "name": "Security Guard", "en": "The exit is on your left.",                                  "pt": "A saída fica à sua esquerda." },
+    { "name": "Mr. Fox",        "en": "Thanks.",                                                    "pt": "Obrigado." },
+    { "name": "Marilyn",        "en": "Come on, Dad. Our car is in A15.",                           "pt": "Vamos, pai. Nosso carro está na A15." }
+  ],
+
+  "days": [
+    {
+      "day": 1,
+      "weekday": "Segunda-feira",
+      "generated": true,
+      "copyWords": ["mall", "candy kiosk", "parking lot", "exit", "late"],
+      "complete": [
+        { "before": "Their cousin is at the",        "after": ".",               "hint": "shopping",          "answer": "mall" },
+        { "before": "Where's the exit to the",       "after": ", please?",       "hint": "estacionamento",    "answer": "parking lot" },
+        { "before": "Turn right at the",             "after": ".",               "hint": "quiosque de doces", "answer": "candy kiosk" },
+        { "before": "The",                           "after": "is on your left.", "hint": "saída",            "answer": "exit" },
+        { "before": "We are",                        "after": "for the show.",   "hint": "atrasados",         "answer": "late" },
+        { "before": "It's seven-",                   "after": ".",               "hint": "quinze",            "answer": "fifteen" }
+      ],
+      "writing": {
+        "model": "Turn + [right / left] + at the + [lugar].",
+        "example": { "en": "Turn right at the candy kiosk.", "pt": "Vire à direita no quiosque de doces." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "shopping",          "options": ["mall", "parking lot", "exit", "candy"],             "answer": "mall" },
+          { "prompt": "estacionamento",    "options": ["parking lot", "mall", "candy kiosk", "exit"],       "answer": "parking lot" },
+          { "prompt": "saída",             "options": ["exit", "late", "mall", "candy"],                    "answer": "exit" },
+          { "prompt": "quiosque de doces", "options": ["candy kiosk", "candy", "parking lot", "security guard"], "answer": "candy kiosk" }
+        ]
+      }
+    },
+
+    {
+      "day": 2,
+      "weekday": "Terça-feira",
+      "generated": true,
+      "copyWords": ["candy", "security guard", "sleepy", "busy", "sad"],
+      "complete": [
+        { "before": "Ann is",                "after": ".",                  "hint": "com sono",     "answer": "sleepy" },
+        { "before": "Sharon is",             "after": ".",                  "hint": "ocupada",      "answer": "busy" },
+        { "before": "Lucy is",               "after": ".",                  "hint": "triste",       "answer": "sad" },
+        { "before": "He's a",                "after": "at the mall.",       "hint": "segurança",    "answer": "security guard" },
+        { "before": "This",                  "after": "is really good.",    "hint": "doce / bala",  "answer": "candy" },
+        { "before": "Are you sleepy? No, we", "after": ".",                 "hint": "não estamos",  "answer": "aren't" }
+      ],
+      "writing": {
+        "model": "[Nome] + is + [sleepy / busy / sad].",
+        "example": { "en": "Lucy is sad.", "pt": "A Lucy está triste." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "com sono",   "options": ["sleepy", "sad", "busy", "late"],                         "answer": "sleepy" },
+          { "prompt": "ocupado(a)", "options": ["busy", "sleepy", "sad", "late"],                         "answer": "busy" },
+          { "prompt": "triste",     "options": ["sad", "busy", "sleepy", "exit"],                         "answer": "sad" },
+          { "prompt": "segurança",  "options": ["security guard", "candy kiosk", "parking lot", "mall"],  "answer": "security guard" }
+        ]
+      }
+    },
+
+    {
+      "day": 3,
+      "weekday": "Quarta-feira",
+      "generated": true,
+      "copyWords": ["exit", "parking lot", "fifteen", "twenty", "mall"],
+      "complete": [
+        { "before": "Oh, it's seven-",        "after": ".",                    "hint": "vinte",          "answer": "twenty" },
+        { "before": "Turn",                   "after": "at the bus stop.",     "hint": "esquerda",       "answer": "left" },
+        { "before": "Our car is in the",      "after": ".",                    "hint": "estacionamento", "answer": "parking lot" },
+        { "before": "Where's the",            "after": ", please?",            "hint": "saída",          "answer": "exit" },
+        { "before": "Let's go to the",        "after": ".",                    "hint": "shopping",       "answer": "mall" },
+        { "before": "It's two-",              "after": ".",                    "hint": "quinze",         "answer": "fifteen" }
+      ],
+      "writing": {
+        "model": "It's + [hora].",
+        "example": { "en": "It's two-twenty.", "pt": "São duas e vinte." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "quinze (15)", "options": ["fifteen", "twenty", "late", "exit"],      "answer": "fifteen" },
+          { "prompt": "vinte (20)",  "options": ["twenty", "fifteen", "sad", "mall"],       "answer": "twenty" },
+          { "prompt": "esquerda",    "options": ["left", "right", "late", "exit"],          "answer": "left" },
+          { "prompt": "direita",     "options": ["right", "left", "busy", "late"],          "answer": "right" }
+        ]
+      }
+    },
+
+    {
+      "day": 4,
+      "weekday": "Quinta-feira",
+      "generated": true,
+      "copyWords": ["candy", "candy kiosk", "security guard", "late", "busy"],
+      "complete": [
+        { "before": "Your aunt is",            "after": ", girls.",              "hint": "ocupada",            "answer": "busy" },
+        { "before": "You are",                 "after": "for the show.",         "hint": "atrasados",          "answer": "late" },
+        { "before": "Where's the",             "after": "?",                     "hint": "quiosque de doces",  "answer": "candy kiosk" },
+        { "before": "Is he a",                 "after": "?",                     "hint": "segurança",          "answer": "security guard" },
+        { "before": "Look at that",            "after": ".",                     "hint": "doces",              "answer": "candy" },
+        { "before": "Come on, Dad.",           "after": "car is in A15.",        "hint": "nosso",              "answer": "Our" }
+      ],
+      "writing": {
+        "model": "We are late for the + [lugar / evento].",
+        "example": { "en": "We are late for the show.", "pt": "Estamos atrasados para o show." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "doces / balas",   "options": ["candy", "candy kiosk", "mall", "exit"],      "answer": "candy" },
+          { "prompt": "atrasado(a)",     "options": ["late", "sad", "busy", "sleepy"],             "answer": "late" },
+          { "prompt": "nosso(a)",        "options": ["our", "your", "their", "his"],              "answer": "our" },
+          { "prompt": "ocupado(a)",      "options": ["busy", "late", "sad", "sleepy"],             "answer": "busy" }
+        ]
+      }
+    },
+
+    {
+      "day": 5,
+      "weekday": "Sexta-feira",
+      "generated": true,
+      "copyWords": ["sleepy", "sad", "twenty", "fifteen", "parking lot"],
+      "complete": [
+        { "before": "Are you",                 "after": "? No, we aren't.",      "hint": "tristes",            "answer": "sad" },
+        { "before": "Are you",                 "after": "? Yes, we are.",        "hint": "com sono",           "answer": "sleepy" },
+        { "before": "Magic Ring is on at seven-", "after": ".",                  "hint": "quinze",             "answer": "fifteen" },
+        { "before": "It's three-",             "after": ".",                     "hint": "vinte",              "answer": "twenty" },
+        { "before": "The exit to the",         "after": "is on your left.",      "hint": "estacionamento",     "answer": "parking lot" },
+        { "before": "The security guard is at the", "after": ".",                "hint": "saída",              "answer": "exit" }
+      ],
+      "writing": {
+        "model": "Are you + [sleepy / busy / sad]?",
+        "example": { "en": "Are you sleepy?", "pt": "Vocês estão com sono?" }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "estacionamento", "options": ["parking lot", "mall", "exit", "candy kiosk"],         "answer": "parking lot" },
+          { "prompt": "com sono",       "options": ["sleepy", "busy", "sad", "late"],                      "answer": "sleepy" },
+          { "prompt": "triste",         "options": ["sad", "sleepy", "late", "busy"],                      "answer": "sad" },
+          { "prompt": "vinte (20)",     "options": ["twenty", "fifteen", "exit", "candy"],                 "answer": "twenty" }
+        ]
+      }
+    }
+  ]
+}

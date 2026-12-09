@@ -1,0 +1,643 @@
+{
+  "week": 13,
+  "theme": "Lesson 10 — At a Department Store",
+  "themePt": "Numa loja de departamentos (Livro 2)",
+  "themeEmoji": "⌚",
+  "vocabulary": [
+    {
+      "en": "department store",
+      "pt": "loja de departamentos"
+    },
+    {
+      "en": "salesperson",
+      "pt": "vendedor(a)"
+    },
+    {
+      "en": "watch",
+      "pt": "relógio (de pulso)"
+    },
+    {
+      "en": "belt",
+      "pt": "cinto"
+    },
+    {
+      "en": "scarf",
+      "pt": "cachecol"
+    },
+    {
+      "en": "necklace",
+      "pt": "colar"
+    },
+    {
+      "en": "dollars",
+      "pt": "dólares"
+    },
+    {
+      "en": "cents",
+      "pt": "centavos"
+    },
+    {
+      "en": "expensive",
+      "pt": "caro(a)"
+    },
+    {
+      "en": "pink",
+      "pt": "rosa"
+    },
+    {
+      "en": "brown",
+      "pt": "marrom"
+    },
+    {
+      "en": "green",
+      "pt": "verde"
+    }
+  ],
+  "verbs": [
+    {
+      "en": "to be → It's / It's not",
+      "pt": "ser (é / não é)"
+    },
+    {
+      "en": "How much is…?",
+      "pt": "Quanto custa…?"
+    },
+    {
+      "en": "How about…? / Let's get…",
+      "pt": "Que tal…? / Vamos comprar…"
+    },
+    {
+      "en": "Can you set the time? — Sure.",
+      "pt": "Você pode acertar a hora? — Claro."
+    }
+  ],
+  "dialogue_context_only": [
+    {
+      "name": "Melanie",
+      "en": "How about this pink watch for Mary?",
+      "pt": "Que tal este relógio rosa para a Mary?"
+    },
+    {
+      "name": "Alice",
+      "en": "OK.",
+      "pt": "Está bem."
+    },
+    {
+      "name": "Alice",
+      "en": "How much is this watch, please?",
+      "pt": "Quanto custa este relógio, por favor?"
+    },
+    {
+      "name": "Salesperson",
+      "en": "It's $10.25.",
+      "pt": "Custa 10 dólares e 25 centavos."
+    },
+    {
+      "name": "Alice",
+      "en": "Let's get it. It's not expensive.",
+      "pt": "Vamos levar. Não é caro."
+    },
+    {
+      "name": "Melanie",
+      "en": "Yeah.",
+      "pt": "É."
+    },
+    {
+      "name": "Melanie",
+      "en": "Can you set the time, please?",
+      "pt": "Você pode acertar a hora, por favor?"
+    },
+    {
+      "name": "Salesperson",
+      "en": "Sure.",
+      "pt": "Claro."
+    },
+    {
+      "name": "Salesperson",
+      "en": "Let me see. It's 11:05.",
+      "pt": "Deixa eu ver. São 11h05."
+    },
+    {
+      "name": "Salesperson",
+      "en": "Here you go.",
+      "pt": "Aqui está."
+    },
+    {
+      "name": "Alice",
+      "en": "Thanks.",
+      "pt": "Obrigada."
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "weekday": "Segunda-feira",
+      "generated": true,
+      "copyWords": [
+        "department store",
+        "salesperson",
+        "watch",
+        "belt",
+        "dollars"
+      ],
+      "complete": [
+        {
+          "before": "How about this pink",
+          "after": "for Mary?",
+          "hint": "relógio",
+          "answer": "watch"
+        },
+        {
+          "before": "Let's get this",
+          "after": "for Lucy.",
+          "hint": "cinto",
+          "answer": "belt"
+        },
+        {
+          "before": "It's ten",
+          "after": "and twenty-five cents.",
+          "hint": "dólares",
+          "answer": "dollars"
+        },
+        {
+          "before": "Let's get it. It's not",
+          "after": ".",
+          "hint": "caro",
+          "answer": "expensive"
+        },
+        {
+          "before": "Can you set the time, please?",
+          "after": ".",
+          "hint": "Claro",
+          "answer": "Sure"
+        },
+        {
+          "before": "At a department store: the",
+          "after": "is really nice.",
+          "hint": "vendedora",
+          "answer": "salesperson"
+        }
+      ],
+      "writing": {
+        "model": "How about this + [cor] + [objeto] + for + [nome]?",
+        "example": {
+          "en": "How about this pink watch for Mary?",
+          "pt": "Que tal este relógio rosa para a Mary?"
+        }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          {
+            "prompt": "relógio (de pulso)",
+            "options": [
+              "scarf",
+              "belt",
+              "necklace",
+              "watch"
+            ],
+            "answer": "watch"
+          },
+          {
+            "prompt": "cinto",
+            "options": [
+              "belt",
+              "necklace",
+              "watch",
+              "cents"
+            ],
+            "answer": "belt"
+          },
+          {
+            "prompt": "vendedor(a)",
+            "options": [
+              "expensive",
+              "salesperson",
+              "scarf",
+              "department store"
+            ],
+            "answer": "salesperson"
+          },
+          {
+            "prompt": "dólares",
+            "options": [
+              "pink",
+              "belt",
+              "dollars",
+              "cents"
+            ],
+            "answer": "dollars"
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "weekday": "Terça-feira",
+      "generated": true,
+      "copyWords": [
+        "scarf",
+        "necklace",
+        "cents",
+        "expensive",
+        "pink"
+      ],
+      "complete": [
+        {
+          "before": "Let's get this",
+          "after": "for Lucy.",
+          "hint": "cachecol",
+          "answer": "scarf"
+        },
+        {
+          "before": "How much is that",
+          "after": "?",
+          "hint": "colar",
+          "answer": "necklace"
+        },
+        {
+          "before": "It's twelve dollars and twenty-five",
+          "after": ".",
+          "hint": "centavos",
+          "answer": "cents"
+        },
+        {
+          "before": "Oh, no! It's really",
+          "after": ".",
+          "hint": "caro",
+          "answer": "expensive"
+        },
+        {
+          "before": "What color is it? It's",
+          "after": ".",
+          "hint": "rosa",
+          "answer": "pink"
+        },
+        {
+          "before": "How",
+          "after": "is this belt?",
+          "hint": "quanto",
+          "answer": "much"
+        }
+      ],
+      "writing": {
+        "model": "How much is this + [objeto]?",
+        "example": {
+          "en": "How much is this scarf?",
+          "pt": "Quanto custa este cachecol?"
+        }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          {
+            "prompt": "cachecol",
+            "options": [
+              "scarf",
+              "watch",
+              "belt",
+              "necklace"
+            ],
+            "answer": "scarf"
+          },
+          {
+            "prompt": "colar",
+            "options": [
+              "watch",
+              "dollars",
+              "scarf",
+              "necklace"
+            ],
+            "answer": "necklace"
+          },
+          {
+            "prompt": "caro(a)",
+            "options": [
+              "cents",
+              "pink",
+              "expensive",
+              "brown"
+            ],
+            "answer": "expensive"
+          },
+          {
+            "prompt": "centavos",
+            "options": [
+              "green",
+              "cents",
+              "scarf",
+              "dollars"
+            ],
+            "answer": "cents"
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "weekday": "Quarta-feira",
+      "generated": true,
+      "copyWords": [
+        "department store",
+        "watch",
+        "brown",
+        "green",
+        "salesperson"
+      ],
+      "complete": [
+        {
+          "before": "How about this",
+          "after": "watch for your dad?",
+          "hint": "marrom",
+          "answer": "brown"
+        },
+        {
+          "before": "And how about this",
+          "after": "watch? It's $15.25.",
+          "hint": "verde",
+          "answer": "green"
+        },
+        {
+          "before": "The candy kiosk is in front of the",
+          "after": ".",
+          "hint": "loja de departamentos",
+          "answer": "department store"
+        },
+        {
+          "before": "Can you set the",
+          "after": ", please?",
+          "hint": "hora",
+          "answer": "time"
+        },
+        {
+          "before": "Hey, Dad. Here's my new",
+          "after": ".",
+          "hint": "relógio",
+          "answer": "watch"
+        },
+        {
+          "before": "Is she a",
+          "after": "?",
+          "hint": "vendedor",
+          "answer": "salesperson"
+        }
+      ],
+      "writing": {
+        "model": "It's + [número] + dollars and + [número] + cents.",
+        "example": {
+          "en": "It's ten dollars and twenty-five cents.",
+          "pt": "Custa dez dólares e vinte e cinco centavos."
+        }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          {
+            "prompt": "loja de departamentos",
+            "options": [
+              "department store",
+              "necklace",
+              "expensive",
+              "salesperson"
+            ],
+            "answer": "department store"
+          },
+          {
+            "prompt": "marrom",
+            "options": [
+              "belt",
+              "brown",
+              "green",
+              "pink"
+            ],
+            "answer": "brown"
+          },
+          {
+            "prompt": "verde",
+            "options": [
+              "brown",
+              "scarf",
+              "green",
+              "pink"
+            ],
+            "answer": "green"
+          },
+          {
+            "prompt": "hora",
+            "options": [
+              "much",
+              "Sure",
+              "watch",
+              "time"
+            ],
+            "answer": "time"
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "weekday": "Quinta-feira",
+      "generated": true,
+      "copyWords": [
+        "belt",
+        "necklace",
+        "dollars",
+        "cents",
+        "expensive"
+      ],
+      "complete": [
+        {
+          "before": "How about that brown",
+          "after": "for Jill?",
+          "hint": "cinto",
+          "answer": "belt"
+        },
+        {
+          "before": "Let's get this",
+          "after": "for Mary.",
+          "hint": "colar",
+          "answer": "necklace"
+        },
+        {
+          "before": "It's forty-five",
+          "after": "and fifty cents.",
+          "hint": "dólares",
+          "answer": "dollars"
+        },
+        {
+          "before": "It's fifteen dollars and twenty-five",
+          "after": ".",
+          "hint": "centavos",
+          "answer": "cents"
+        },
+        {
+          "before": "How much is that green scarf? It's not",
+          "after": ".",
+          "hint": "caro",
+          "answer": "expensive"
+        },
+        {
+          "before": "How",
+          "after": "this pink scarf for Lucy?",
+          "hint": "que tal",
+          "answer": "about"
+        }
+      ],
+      "writing": {
+        "model": "Let's get this + [objeto] + for + [nome].",
+        "example": {
+          "en": "Let's get this necklace for Lucy.",
+          "pt": "Vamos comprar este colar para a Lucy."
+        }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          {
+            "prompt": "colar",
+            "options": [
+              "necklace",
+              "watch",
+              "belt",
+              "scarf"
+            ],
+            "answer": "necklace"
+          },
+          {
+            "prompt": "cinto",
+            "options": [
+              "scarf",
+              "belt",
+              "dollars",
+              "necklace"
+            ],
+            "answer": "belt"
+          },
+          {
+            "prompt": "que tal (How ___ …?)",
+            "options": [
+              "much",
+              "time",
+              "about",
+              "Sure"
+            ],
+            "answer": "about"
+          },
+          {
+            "prompt": "quanto (How ___ is it?)",
+            "options": [
+              "time",
+              "about",
+              "green",
+              "much"
+            ],
+            "answer": "much"
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "weekday": "Sexta-feira",
+      "generated": true,
+      "copyWords": [
+        "scarf",
+        "pink",
+        "brown",
+        "green",
+        "department store"
+      ],
+      "complete": [
+        {
+          "before": "What color is your new scarf? It's",
+          "after": ".",
+          "hint": "verde",
+          "answer": "green"
+        },
+        {
+          "before": "How much is that pink",
+          "after": "?",
+          "hint": "cachecol",
+          "answer": "scarf"
+        },
+        {
+          "before": "Is that belt",
+          "after": "?",
+          "hint": "marrom",
+          "answer": "brown"
+        },
+        {
+          "before": "Mary's new watch is",
+          "after": ".",
+          "hint": "rosa",
+          "answer": "pink"
+        },
+        {
+          "before": "Let's go to the",
+          "after": ".",
+          "hint": "loja de departamentos",
+          "answer": "department store"
+        },
+        {
+          "before": "Is this necklace",
+          "after": "?",
+          "hint": "caro",
+          "answer": "expensive"
+        }
+      ],
+      "writing": {
+        "model": "What color is your + [objeto]? It's + [cor].",
+        "example": {
+          "en": "What color is your scarf? It's green.",
+          "pt": "Qual a cor do seu cachecol? É verde."
+        }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          {
+            "prompt": "rosa",
+            "options": [
+              "pink",
+              "brown",
+              "green",
+              "cents"
+            ],
+            "answer": "pink"
+          },
+          {
+            "prompt": "vendedor(a)",
+            "options": [
+              "belt",
+              "salesperson",
+              "watch",
+              "department store"
+            ],
+            "answer": "salesperson"
+          },
+          {
+            "prompt": "Claro.",
+            "options": [
+              "time",
+              "about",
+              "Sure",
+              "much"
+            ],
+            "answer": "Sure"
+          },
+          {
+            "prompt": "relógio (de pulso)",
+            "options": [
+              "necklace",
+              "belt",
+              "scarf",
+              "watch"
+            ],
+            "answer": "watch"
+          }
+        ]
+      }
+    }
+  ]
+}

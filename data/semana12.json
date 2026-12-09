@@ -1,0 +1,617 @@
+{
+  "week": 12,
+  "theme": "Lesson 9 — Yummy Milk with Nesquik",
+  "themePt": "Leite gostoso com Nesquik (Livro 2)",
+  "themeEmoji": "🥛",
+  "vocabulary": [
+    {
+      "en": "supermarket",
+      "pt": "supermercado"
+    },
+    {
+      "en": "aisle",
+      "pt": "corredor (do mercado)"
+    },
+    {
+      "en": "groceries",
+      "pt": "compras (de mercado)"
+    },
+    {
+      "en": "milk",
+      "pt": "leite"
+    },
+    {
+      "en": "rabbit",
+      "pt": "coelho"
+    },
+    {
+      "en": "children",
+      "pt": "crianças"
+    },
+    {
+      "en": "upstairs",
+      "pt": "lá em cima / andar de cima"
+    },
+    {
+      "en": "downstairs",
+      "pt": "lá embaixo / andar de baixo"
+    },
+    {
+      "en": "outside",
+      "pt": "lá fora"
+    }
+  ],
+  "verbs": [
+    {
+      "en": "can / can't",
+      "pt": "poder / não poder"
+    },
+    {
+      "en": "Can we…? → Yes, you can / No, you can't",
+      "pt": "Podemos…? → Sim, podem / Não, não podem"
+    },
+    {
+      "en": "to be → is / are",
+      "pt": "ser ou estar"
+    }
+  ],
+  "dialogue_context_only": [
+    {
+      "name": "Rabbit",
+      "en": "Bingo!",
+      "pt": "Bingo!"
+    },
+    {
+      "name": "Thomas",
+      "en": "Attention all units: Code yellow in aisle five.",
+      "pt": "Atenção, todas as unidades: código amarelo no corredor cinco."
+    },
+    {
+      "name": "Melissa",
+      "en": "Code yellow!",
+      "pt": "Código amarelo!"
+    },
+    {
+      "name": "William",
+      "en": "Code yellow!",
+      "pt": "Código amarelo!"
+    },
+    {
+      "name": "Children",
+      "en": "Code yellow!",
+      "pt": "Código amarelo!"
+    },
+    {
+      "name": "Rabbit",
+      "en": "Wow!",
+      "pt": "Uau!"
+    },
+    {
+      "name": "Thomas",
+      "en": "Hi, Mrs. Johnson.",
+      "pt": "Oi, Sra. Johnson."
+    },
+    {
+      "name": "Children",
+      "en": "Can we help you with your groceries?",
+      "pt": "Podemos ajudar a senhora com as compras?"
+    },
+    {
+      "name": "Mrs. Johnson",
+      "en": "Yes, you can.",
+      "pt": "Sim, podem."
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "weekday": "Segunda-feira",
+      "generated": true,
+      "copyWords": [
+        "supermarket",
+        "aisle",
+        "groceries",
+        "milk",
+        "children"
+      ],
+      "complete": [
+        {
+          "before": "Code yellow in",
+          "after": "five.",
+          "hint": "corredor",
+          "answer": "aisle"
+        },
+        {
+          "before": "Can we help you with your",
+          "after": "?",
+          "hint": "compras",
+          "answer": "groceries"
+        },
+        {
+          "before": "Yes, you",
+          "after": ".",
+          "hint": "podem",
+          "answer": "can"
+        },
+        {
+          "before": "The",
+          "after": "is in aisle five.",
+          "hint": "leite",
+          "answer": "milk"
+        },
+        {
+          "before": "The",
+          "after": "are at the supermarket.",
+          "hint": "crianças",
+          "answer": "children"
+        },
+        {
+          "before": "Let's go to the",
+          "after": ".",
+          "hint": "supermercado",
+          "answer": "supermarket"
+        }
+      ],
+      "writing": {
+        "model": "Can we help you with your + [objeto]?",
+        "example": {
+          "en": "Can we help you with your groceries?",
+          "pt": "Podemos ajudar você com as compras?"
+        }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          {
+            "prompt": "supermercado",
+            "options": [
+              "supermarket",
+              "rabbit",
+              "groceries",
+              "aisle"
+            ],
+            "answer": "supermarket"
+          },
+          {
+            "prompt": "corredor (do mercado)",
+            "options": [
+              "children",
+              "outside",
+              "aisle",
+              "milk"
+            ],
+            "answer": "aisle"
+          },
+          {
+            "prompt": "leite",
+            "options": [
+              "rabbit",
+              "milk",
+              "aisle",
+              "groceries"
+            ],
+            "answer": "milk"
+          },
+          {
+            "prompt": "compras (de mercado)",
+            "options": [
+              "supermarket",
+              "children",
+              "milk",
+              "groceries"
+            ],
+            "answer": "groceries"
+          }
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "weekday": "Terça-feira",
+      "generated": true,
+      "copyWords": [
+        "rabbit",
+        "upstairs",
+        "downstairs",
+        "outside",
+        "milk"
+      ],
+      "complete": [
+        {
+          "before": "The woman is",
+          "after": ".",
+          "hint": "lá embaixo",
+          "answer": "downstairs"
+        },
+        {
+          "before": "The boys are",
+          "after": ".",
+          "hint": "lá fora",
+          "answer": "outside"
+        },
+        {
+          "before": "The man is",
+          "after": ".",
+          "hint": "lá em cima",
+          "answer": "upstairs"
+        },
+        {
+          "before": "Can we go outside now? No, you",
+          "after": ".",
+          "hint": "não podem",
+          "answer": "can't"
+        },
+        {
+          "before": "Look! A",
+          "after": "!",
+          "hint": "coelho",
+          "answer": "rabbit"
+        },
+        {
+          "before": "Yummy",
+          "after": "!",
+          "hint": "leite",
+          "answer": "milk"
+        }
+      ],
+      "writing": {
+        "model": "The + [pessoa] + is + [upstairs / downstairs / outside].",
+        "example": {
+          "en": "The woman is downstairs.",
+          "pt": "A mulher está lá embaixo."
+        }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          {
+            "prompt": "coelho",
+            "options": [
+              "milk",
+              "children",
+              "aisle",
+              "rabbit"
+            ],
+            "answer": "rabbit"
+          },
+          {
+            "prompt": "lá em cima",
+            "options": [
+              "upstairs",
+              "downstairs",
+              "aisle",
+              "outside"
+            ],
+            "answer": "upstairs"
+          },
+          {
+            "prompt": "lá embaixo",
+            "options": [
+              "groceries",
+              "outside",
+              "downstairs",
+              "upstairs"
+            ],
+            "answer": "downstairs"
+          },
+          {
+            "prompt": "lá fora",
+            "options": [
+              "downstairs",
+              "outside",
+              "supermarket",
+              "upstairs"
+            ],
+            "answer": "outside"
+          }
+        ]
+      }
+    },
+    {
+      "day": 3,
+      "weekday": "Quarta-feira",
+      "generated": true,
+      "copyWords": [
+        "supermarket",
+        "children",
+        "aisle",
+        "upstairs",
+        "groceries"
+      ],
+      "complete": [
+        {
+          "before": "Can we go",
+          "after": "now?",
+          "hint": "lá fora",
+          "answer": "outside"
+        },
+        {
+          "before": "Attention all units: Code yellow in aisle",
+          "after": ".",
+          "hint": "cinco",
+          "answer": "five"
+        },
+        {
+          "before": "The",
+          "after": "are upstairs.",
+          "hint": "crianças",
+          "answer": "children"
+        },
+        {
+          "before": "Your groceries are in the",
+          "after": ".",
+          "hint": "corredor",
+          "answer": "aisle"
+        },
+        {
+          "before": "Is the",
+          "after": "far from here?",
+          "hint": "supermercado",
+          "answer": "supermarket"
+        },
+        {
+          "before": "Mrs. Johnson's",
+          "after": "are in the car.",
+          "hint": "compras",
+          "answer": "groceries"
+        }
+      ],
+      "writing": {
+        "model": "Can we go + [upstairs / downstairs / outside] + now?",
+        "example": {
+          "en": "Can we go outside now?",
+          "pt": "Podemos ir lá fora agora?"
+        }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          {
+            "prompt": "crianças",
+            "options": [
+              "rabbit",
+              "groceries",
+              "children",
+              "milk"
+            ],
+            "answer": "children"
+          },
+          {
+            "prompt": "podem / pode",
+            "options": [
+              "aisle",
+              "five",
+              "can't",
+              "can"
+            ],
+            "answer": "can"
+          },
+          {
+            "prompt": "supermercado",
+            "options": [
+              "supermarket",
+              "outside",
+              "upstairs",
+              "aisle"
+            ],
+            "answer": "supermarket"
+          },
+          {
+            "prompt": "cinco",
+            "options": [
+              "aisle",
+              "five",
+              "milk",
+              "can"
+            ],
+            "answer": "five"
+          }
+        ]
+      }
+    },
+    {
+      "day": 4,
+      "weekday": "Quinta-feira",
+      "generated": true,
+      "copyWords": [
+        "milk",
+        "rabbit",
+        "downstairs",
+        "outside",
+        "children"
+      ],
+      "complete": [
+        {
+          "before": "Can we go",
+          "after": "now?",
+          "hint": "lá em cima",
+          "answer": "upstairs"
+        },
+        {
+          "before": "The",
+          "after": "is outside.",
+          "hint": "coelho",
+          "answer": "rabbit"
+        },
+        {
+          "before": "Yes, you",
+          "after": ". Let's go outside!",
+          "hint": "podem",
+          "answer": "can"
+        },
+        {
+          "before": "Can we go",
+          "after": "now?",
+          "hint": "lá embaixo",
+          "answer": "downstairs"
+        },
+        {
+          "before": "The",
+          "after": "is in the supermarket.",
+          "hint": "leite",
+          "answer": "milk"
+        },
+        {
+          "before": "Can the",
+          "after": "go outside now?",
+          "hint": "crianças",
+          "answer": "children"
+        }
+      ],
+      "writing": {
+        "model": "Can I help you, + [nome]?",
+        "example": {
+          "en": "Can I help you, Mrs. Stuart?",
+          "pt": "Posso ajudar a senhora, Sra. Stuart?"
+        }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          {
+            "prompt": "leite",
+            "options": [
+              "outside",
+              "rabbit",
+              "milk",
+              "groceries"
+            ],
+            "answer": "milk"
+          },
+          {
+            "prompt": "não podem",
+            "options": [
+              "five",
+              "can't",
+              "can",
+              "aisle"
+            ],
+            "answer": "can't"
+          },
+          {
+            "prompt": "lá embaixo",
+            "options": [
+              "downstairs",
+              "upstairs",
+              "outside",
+              "children"
+            ],
+            "answer": "downstairs"
+          },
+          {
+            "prompt": "coelho",
+            "options": [
+              "children",
+              "milk",
+              "supermarket",
+              "rabbit"
+            ],
+            "answer": "rabbit"
+          }
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "weekday": "Sexta-feira",
+      "generated": true,
+      "copyWords": [
+        "groceries",
+        "aisle",
+        "supermarket",
+        "upstairs",
+        "downstairs"
+      ],
+      "complete": [
+        {
+          "before": "The milk is in aisle five at the",
+          "after": ".",
+          "hint": "supermercado",
+          "answer": "supermarket"
+        },
+        {
+          "before": "Can we help you with the",
+          "after": ", Mrs. Johnson?",
+          "hint": "compras",
+          "answer": "groceries"
+        },
+        {
+          "before": "Is the",
+          "after": "upstairs?",
+          "hint": "coelho",
+          "answer": "rabbit"
+        },
+        {
+          "before": "The girls are",
+          "after": ".",
+          "hint": "lá em cima",
+          "answer": "upstairs"
+        },
+        {
+          "before": "Mrs. Johnson is",
+          "after": ".",
+          "hint": "lá embaixo",
+          "answer": "downstairs"
+        },
+        {
+          "before": "Code yellow in this",
+          "after": "!",
+          "hint": "corredor",
+          "answer": "aisle"
+        }
+      ],
+      "writing": {
+        "model": "The + [objeto] + is in aisle + [número].",
+        "example": {
+          "en": "The milk is in aisle five.",
+          "pt": "O leite está no corredor cinco."
+        }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          {
+            "prompt": "compras (de mercado)",
+            "options": [
+              "children",
+              "aisle",
+              "rabbit",
+              "groceries"
+            ],
+            "answer": "groceries"
+          },
+          {
+            "prompt": "lá em cima",
+            "options": [
+              "outside",
+              "milk",
+              "upstairs",
+              "downstairs"
+            ],
+            "answer": "upstairs"
+          },
+          {
+            "prompt": "corredor (do mercado)",
+            "options": [
+              "groceries",
+              "aisle",
+              "supermarket",
+              "outside"
+            ],
+            "answer": "aisle"
+          },
+          {
+            "prompt": "lá fora",
+            "options": [
+              "outside",
+              "upstairs",
+              "downstairs",
+              "rabbit"
+            ],
+            "answer": "outside"
+          }
+        ]
+      }
+    }
+  ]
+}
