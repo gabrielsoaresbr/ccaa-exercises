@@ -1,0 +1,176 @@
+{
+  "week": 8,
+  "theme": "Lesson 5 — In the Corridor",
+  "themePt": "No corredor (Livro 2)",
+  "themeEmoji": "🚪",
+
+  "vocabulary": [
+    { "en": "apartment",          "pt": "apartamento" },
+    { "en": "corridor",           "pt": "corredor" },
+    { "en": "door",               "pt": "porta" },
+    { "en": "next-door neighbor", "pt": "vizinho(a) de porta" },
+    { "en": "flight attendant",   "pt": "comissário(a) de bordo" },
+    { "en": "ticket agent",       "pt": "agente de passagens" },
+    { "en": "gray-haired",        "pt": "de cabelo grisalho" },
+    { "en": "blond",              "pt": "loiro(a)" },
+    { "en": "dark-haired",        "pt": "de cabelo escuro" },
+    { "en": "red-headed",         "pt": "ruivo(a)" }
+  ],
+
+  "verbs": [
+    { "en": "to be → is / isn't", "pt": "ser ou estar (é / não é)" },
+    { "en": "she / her",          "pt": "ela / dela" }
+  ],
+
+  "dialogue_context_only": [
+    { "name": "Rachel", "en": "Who is that gray-haired woman with your mom?", "pt": "Quem é aquela mulher grisalha com a sua mãe?" },
+    { "name": "Pamela", "en": "That's Mrs. Thompson. She's really nice.",     "pt": "É a Sra. Thompson. Ela é muito legal." },
+    { "name": "Pamela", "en": "And that's her apartment.",                     "pt": "E aquele é o apartamento dela." },
+    { "name": "Rachel", "en": "So she's your next-door neighbor.",             "pt": "Então ela é sua vizinha de porta." },
+    { "name": "Pamela", "en": "Yeah.",                                         "pt": "É." },
+    { "name": "Rachel", "en": "Is she a flight attendant like your mom?",      "pt": "Ela é comissária de bordo como a sua mãe?" },
+    { "name": "Pamela", "en": "No, she isn't. She's a ticket agent.",          "pt": "Não, não é. Ela é agente de passagens." }
+  ],
+
+  "days": [
+    {
+      "day": 1,
+      "weekday": "Segunda-feira",
+      "generated": true,
+      "copyWords": ["apartment", "corridor", "door", "flight attendant", "ticket agent"],
+      "complete": [
+        { "before": "That's her",                "after": ".",                      "hint": "apartamento",            "answer": "apartment" },
+        { "before": "She's in the",              "after": ".",                      "hint": "corredor",               "answer": "corridor" },
+        { "before": "Who is that",               "after": "woman with your mom?",   "hint": "de cabelo grisalho",     "answer": "gray-haired" },
+        { "before": "Is she a",                  "after": "like your mom?",         "hint": "comissário(a) de bordo", "answer": "flight attendant" },
+        { "before": "No, she isn't. She's a",    "after": ".",                      "hint": "agente de passagens",    "answer": "ticket agent" },
+        { "before": "So she's your",             "after": ".",                      "hint": "vizinho(a) de porta",    "answer": "next-door neighbor" }
+      ],
+      "writing": {
+        "model": "That's my + [pessoa].",
+        "example": { "en": "That's my next-door neighbor.", "pt": "Aquela é a minha vizinha de porta." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "apartamento",            "options": ["apartment", "corridor", "door", "ticket agent"],              "answer": "apartment" },
+          { "prompt": "corredor",               "options": ["corridor", "door", "apartment", "flight attendant"],          "answer": "corridor" },
+          { "prompt": "porta",                  "options": ["door", "corridor", "apartment", "blond"],                     "answer": "door" },
+          { "prompt": "comissário(a) de bordo", "options": ["flight attendant", "ticket agent", "next-door neighbor", "door"], "answer": "flight attendant" }
+        ]
+      }
+    },
+
+    {
+      "day": 2,
+      "weekday": "Terça-feira",
+      "generated": true,
+      "copyWords": ["next-door neighbor", "blond", "dark-haired", "door", "apartment"],
+      "complete": [
+        { "before": "Is your mom",          "after": "like you?", "hint": "de cabelo escuro",       "answer": "dark-haired" },
+        { "before": "Who's that",           "after": "girl?",     "hint": "loiro(a)",               "answer": "blond" },
+        { "before": "Your",                 "after": "is nice.",  "hint": "apartamento",            "answer": "apartment" },
+        { "before": "That's Debbie, my",    "after": ".",         "hint": "vizinho(a) de porta",    "answer": "next-door neighbor" },
+        { "before": "That's her",           "after": ".",         "hint": "porta",                  "answer": "door" },
+        { "before": "Are you a",            "after": "?",         "hint": "comissário(a) de bordo", "answer": "flight attendant" }
+      ],
+      "writing": {
+        "model": "Is your mom + [cabelo] + like you?",
+        "example": { "en": "Is your mom blond like you?", "pt": "Sua mãe é loira como você?" }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "loiro(a)",            "options": ["blond", "red-headed", "dark-haired", "gray-haired"],          "answer": "blond" },
+          { "prompt": "de cabelo escuro",    "options": ["dark-haired", "gray-haired", "blond", "red-headed"],          "answer": "dark-haired" },
+          { "prompt": "vizinho(a) de porta", "options": ["next-door neighbor", "ticket agent", "flight attendant", "corridor"], "answer": "next-door neighbor" },
+          { "prompt": "agente de passagens", "options": ["ticket agent", "flight attendant", "next-door neighbor", "apartment"], "answer": "ticket agent" }
+        ]
+      }
+    },
+
+    {
+      "day": 3,
+      "weekday": "Quarta-feira",
+      "generated": true,
+      "copyWords": ["corridor", "red-headed", "gray-haired", "ticket agent", "next-door neighbor"],
+      "complete": [
+        { "before": "Who's that",     "after": "girl with Bob?",  "hint": "ruivo(a)",            "answer": "red-headed" },
+        { "before": "She's in the",   "after": "with Grace.",     "hint": "corredor",            "answer": "corridor" },
+        { "before": "Mrs. Miller is", "after": ".",               "hint": "de cabelo grisalho",  "answer": "gray-haired" },
+        { "before": "Is she a",       "after": "?",               "hint": "agente de passagens", "answer": "ticket agent" },
+        { "before": "No, she",        "after": ".",               "hint": "não é",               "answer": "isn't" },
+        { "before": "That's",         "after": "apartment.",      "hint": "dela",                "answer": "her" }
+      ],
+      "writing": {
+        "model": "She's a + [profissão].",
+        "example": { "en": "She's a flight attendant.", "pt": "Ela é comissária de bordo." }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "ruivo(a)",           "options": ["red-headed", "blond", "gray-haired", "dark-haired"],   "answer": "red-headed" },
+          { "prompt": "corredor",           "options": ["corridor", "apartment", "door", "ticket agent"],       "answer": "corridor" },
+          { "prompt": "de cabelo grisalho", "options": ["gray-haired", "dark-haired", "red-headed", "blond"],   "answer": "gray-haired" },
+          { "prompt": "(ela) não é",        "options": ["isn't", "is", "her", "she"],                           "answer": "isn't" }
+        ]
+      }
+    },
+
+    {
+      "day": 4,
+      "weekday": "Quinta-feira",
+      "generated": true,
+      "copyWords": ["apartment", "door", "blond", "red-headed", "flight attendant"],
+      "complete": [
+        { "before": "Kelly is",          "after": ".",               "hint": "loiro(a)",               "answer": "blond" },
+        { "before": "Mary is",           "after": ".",               "hint": "ruivo(a)",               "answer": "red-headed" },
+        { "before": "Is your",           "after": "nice?",           "hint": "apartamento",            "answer": "apartment" },
+        { "before": "Sue is",            "after": ".",               "hint": "de cabelo escuro",       "answer": "dark-haired" },
+        { "before": "Who is that",       "after": "with your mom?",  "hint": "comissário(a) de bordo", "answer": "flight attendant" },
+        { "before": "That's my",         "after": ".",               "hint": "porta",                  "answer": "door" }
+      ],
+      "writing": {
+        "model": "Who is that + [cabelo] + girl?",
+        "example": { "en": "Who is that red-headed girl?", "pt": "Quem é aquela menina ruiva?" }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "porta",            "options": ["door", "apartment", "corridor", "next-door neighbor"], "answer": "door" },
+          { "prompt": "loiro(a)",         "options": ["blond", "gray-haired", "red-headed", "dark-haired"],   "answer": "blond" },
+          { "prompt": "apartamento",      "options": ["apartment", "door", "corridor", "flight attendant"],   "answer": "apartment" },
+          { "prompt": "de cabelo escuro", "options": ["dark-haired", "blond", "gray-haired", "red-headed"],   "answer": "dark-haired" }
+        ]
+      }
+    },
+
+    {
+      "day": 5,
+      "weekday": "Sexta-feira",
+      "generated": true,
+      "copyWords": ["corridor", "ticket agent", "gray-haired", "dark-haired", "next-door neighbor"],
+      "complete": [
+        { "before": "Where is Cathy? She's in the", "after": ".",            "hint": "corredor",               "answer": "corridor" },
+        { "before": "Is she your",                  "after": "?",            "hint": "vizinho(a) de porta",    "answer": "next-door neighbor" },
+        { "before": "Who's that",                   "after": "woman?",       "hint": "de cabelo grisalho",     "answer": "gray-haired" },
+        { "before": "She's a",                      "after": "like my mom.", "hint": "comissário(a) de bordo", "answer": "flight attendant" },
+        { "before": "Are you a",                    "after": "?",            "hint": "agente de passagens",    "answer": "ticket agent" },
+        { "before": "Ruth is not",                  "after": ".",            "hint": "loiro(a)",               "answer": "blond" }
+      ],
+      "writing": {
+        "model": "Is she a + [profissão] + like your mom?",
+        "example": { "en": "Is she a ticket agent like your mom?", "pt": "Ela é agente de passagens como a sua mãe?" }
+      },
+      "activity": {
+        "type": "multiple_choice",
+        "items": [
+          { "prompt": "de cabelo grisalho",  "options": ["gray-haired", "blond", "dark-haired", "red-headed"],               "answer": "gray-haired" },
+          { "prompt": "agente de passagens", "options": ["ticket agent", "flight attendant", "next-door neighbor", "door"],  "answer": "ticket agent" },
+          { "prompt": "vizinho(a) de porta", "options": ["next-door neighbor", "flight attendant", "ticket agent", "apartment"], "answer": "next-door neighbor" },
+          { "prompt": "ruivo(a)",            "options": ["red-headed", "dark-haired", "blond", "gray-haired"],               "answer": "red-headed" }
+        ]
+      }
+    }
+  ]
+}
